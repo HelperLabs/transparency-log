@@ -1,0 +1,7 @@
+{
+  "shard": "legacy",
+  "seqno": 7400378,
+  "rootHash": "44b8bcc7f3398b9c1ab46b0385c5175ee4c251d5d6ec9e1a9fb379443a4d345d",
+  "capturedAt": "2026-11-30T04:04:56.731Z",
+  "source": "https://mypenny-transparency-log.mypenny.workers.dev/api/log/legacy/checkpoint"
+}

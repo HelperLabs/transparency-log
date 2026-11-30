@@ -1,10 +1,10 @@
 {
   "byShard": {
     "legacy": {
-      "seqno": 7400292,
-      "rootHash": "6bceefd27cf1cde2e4451014e5c711517163617d4273b40a93be9341efafdb16",
-      "capturedAt": "2026-11-29T04:04:08.305Z",
-      "file": "anchors/2026/11/2026-11-29T040408Z-7400292.json"
+      "seqno": 7400378,
+      "rootHash": "44b8bcc7f3398b9c1ab46b0385c5175ee4c251d5d6ec9e1a9fb379443a4d345d",
+      "capturedAt": "2026-11-30T04:04:56.731Z",
+      "file": "anchors/2026/11/2026-11-30T040456Z-7400378.json"
     }
   }
 }
