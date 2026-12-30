@@ -7,10 +7,10 @@
       "file": "anchors/2026/11/2026-11-30T040456Z-7400378.json"
     },
     "2026-12": {
-      "seqno": 4891,
-      "rootHash": "d991b3311e6b86341d97b3006048ef605bbdb70a84bc746314c6c6b15ee2c741",
-      "capturedAt": "2026-12-30T02:04:55.193Z",
-      "file": "anchors/2026/12/2026-12-30T020455Z-2026-12-004891.json"
+      "seqno": 4982,
+      "rootHash": "5ccb6d8c8637253216eabfa7725266073e6e0d16757917a1cffa7a7ade540a9d",
+      "capturedAt": "2026-12-30T04:03:46.206Z",
+      "file": "anchors/2026/12/2026-12-30T040346Z-2026-12-004982.json"
     }
   }
 }
