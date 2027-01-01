@@ -1,0 +1,7 @@
+{
+  "shard": "2027-01",
+  "seqno": 92,
+  "rootHash": "75f5fe96b8a7902aff02c6a14a31fa07b4b32471193a800436558a24e89dc9fa",
+  "capturedAt": "2027-01-01T04:03:49.250Z",
+  "source": "https://mypenny-transparency-log.mypenny.workers.dev/api/log/2027-01/checkpoint"
+}
