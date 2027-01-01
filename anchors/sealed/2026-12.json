@@ -1,0 +1,14 @@
+{
+  "format": "mypenny-checkpoint/v0",
+  "origin": "mypenny.ai/transparency-log/2026-12",
+  "shard": "2026-12",
+  "seqno": 5073,
+  "size": 5073,
+  "rootHash": "04481395f6e50026fbe4782d02e6a6e8fd502d2222ca9e8c42d685468abb9741",
+  "sealed": true,
+  "sealedAt": 1798761625579,
+  "successor": "2027-01",
+  "body": "mypenny.ai/transparency-log/2026-12\n5073\nBEgTlfblACb75HgtAuam6P1QLSIiyp6MQtaFRoq7l0E=\n",
+  "capturedAt": "2027-01-01T00:08:34.995Z",
+  "source": "https://mypenny-transparency-log.mypenny.workers.dev/api/log/2026-12/checkpoint"
+}
